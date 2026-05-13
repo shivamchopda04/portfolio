@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shivam Chopda | Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+color:black;
+font-weight:bold;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Shivam</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Hi I'm <span>Shivam Chopda</span></h1>
+<p>Java Developer | Web Developer</p>
+
+<a class="btn" href="https://github.com/shivamchopda04">View GitHub</a>
+
+</section>
+
+<section id="about" class="section">
+
+<h2>About Me</h2>
+
+<p>
+BTech Information Technology student from G.H. Raisoni College of Engineering & Management Pune. Skilled in Java, DSA, SQL and Web Development with experience building academic and real-world applications.
+</p>
+
+</section>
+
+<section id="skills" class="section">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="card">Java</div>
+<div class="card">Data Structures</div>
+<div class="card">SQL</div>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Git & GitHub</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>Payroll Management System</h3>
+<p>Java OOP based employee payroll automation system.</p>
+</div>
+
+<div class="card">
+<h3>Hospital Management System</h3>
+<p>Java + JDBC + MySQL system for hospital operations.</p>
+</div>
+
+<div class="card">
+<h3>Meditation Music Web App</h3>
+<p>Responsive meditation audio streaming application.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="section">
+
+<h2>Contact</h2>
+
+<p>Email: shivamchopda04@gmail.com</p>
+<p>Phone: 7249557050</p>
+<p>GitHub: github.com/shivamchopda04</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shivam Chopda</p>
+
+</footer>
+
+</body>
+</html>
